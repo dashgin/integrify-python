@@ -38,6 +38,7 @@ coverage title="":
 # Build documentation (Azerbaijani)
 docs:
     uv run --no-sync zensical build -f docs/az/mkdocs.yml --strict
+    uv run --no-sync zensical build -f docs/en/mkdocs.yml --strict
 
 # Serve docs locally
 docs-serve lang="az":
