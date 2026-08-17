@@ -219,3 +219,6 @@ __marimo__/
 
 # zensical per-language build output
 docs/*/site/
+
+# User defined
+swagger.json

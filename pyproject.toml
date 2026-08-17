@@ -43,6 +43,7 @@ Documentation = "https://integrify.mmzeynalli.dev"
 [project.optional-dependencies]
 azericard = ["integrify-azericard"]
 clopos = ["integrify-clopos"]
+ecustoms = ["integrify-ecustoms"]
 epoint = ["integrify-epoint"]
 kapitalbank = ["integrify-kapitalbank"]
 lsim = ["integrify-lsim"]
@@ -51,6 +52,7 @@ postaguvercini = ["integrify-postaguvercini"]
 all = [
     "integrify-azericard",
     "integrify-clopos",
+    "integrify-ecustoms",
     "integrify-epoint",
     "integrify-kapitalbank",
     "integrify-lsim",
@@ -86,6 +88,7 @@ members = ["packages/*"]
 integrify-core = { workspace = true }
 integrify-azericard = { workspace = true }
 integrify-clopos = { workspace = true }
+integrify-ecustoms = { workspace = true }
 integrify-epoint = { workspace = true }
 integrify-kapitalbank = { workspace = true }
 integrify-lsim = { workspace = true }
@@ -170,6 +173,7 @@ skips = ["B101"]
 "**/handlers.py" = ["PLR2004"]          # HTTP status-code comparisons (200/404/500)
 "packages/core/src/integrify/api.py" = ["PLR0913", "PLR0917"]   # APIClient.__init__ config args
 "packages/clopos/src/integrify/clopos/client.py" = ["PLR0915"]  # long client __init__
+"packages/ecustoms/src/integrify/ecustoms/client.py" = ["PLR0913", "PLR0917"]  # ECustomsClientClass.__init__ config args
 
 # --------------------------------------------------------------------------- #
 #  ty (static type checker) — https://docs.astral.sh/ty/                      #

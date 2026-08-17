@@ -72,6 +72,7 @@ plugins:
             - ../../packages/lsim/src
             - ../../packages/postaguvercini/src
             - ../../packages/clopos/src
+            - ../../packages/ecustoms/src
           options:
             show_root_heading: true
             show_source: false
@@ -163,3 +164,12 @@ nav:
           - integrations/posta-guvercini/api-reference/client.md
           - Schemas:
               - Response: integrations/posta-guvercini/api-reference/response.md
+  - E-Customs:
+      - integrations/ecustoms/index.md
+      - integrations/ecustoms/env.md
+      - API Referansı:
+          - integrations/ecustoms/api-reference/client.md
+          - Schemas:
+              - Request: integrations/ecustoms/api-reference/request.md
+              - Response: integrations/ecustoms/api-reference/response.md
+              - Enums: integrations/ecustoms/api-reference/enums.md

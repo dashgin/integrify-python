@@ -12,6 +12,7 @@ members = [
     "integrify-azericard",
     "integrify-clopos",
     "integrify-core",
+    "integrify-ecustoms",
     "integrify-epoint",
     "integrify-kapitalbank",
     "integrify-lsim",
@@ -256,7 +257,7 @@ name = "exceptiongroup"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions" },
+    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/50/79/66800aadf48771f6b62f7eb014e352e5d06856655206165d775e675a02c9/exceptiongroup-1.3.1.tar.gz", hash = "sha256:8b412432c6055b0b7d14c310000ae93352ed6754f70fa8f7c34141f91c4e3219", size = 30371, upload-time = "2025-11-21T23:01:54.787Z" }
 wheels = [
@@ -381,6 +382,7 @@ dependencies = [
 all = [
     { name = "integrify-azericard" },
     { name = "integrify-clopos" },
+    { name = "integrify-ecustoms" },
     { name = "integrify-epoint" },
     { name = "integrify-kapitalbank" },
     { name = "integrify-lsim" },
@@ -391,6 +393,9 @@ azericard = [
 ]
 clopos = [
     { name = "integrify-clopos" },
+]
+ecustoms = [
+    { name = "integrify-ecustoms" },
 ]
 epoint = [
     { name = "integrify-epoint" },
@@ -437,6 +442,8 @@ requires-dist = [
     { name = "integrify-clopos", marker = "extra == 'all'", editable = "packages/clopos" },
     { name = "integrify-clopos", marker = "extra == 'clopos'", editable = "packages/clopos" },
     { name = "integrify-core", editable = "packages/core" },
+    { name = "integrify-ecustoms", marker = "extra == 'all'", editable = "packages/ecustoms" },
+    { name = "integrify-ecustoms", marker = "extra == 'ecustoms'", editable = "packages/ecustoms" },
     { name = "integrify-epoint", marker = "extra == 'all'", editable = "packages/epoint" },
     { name = "integrify-epoint", marker = "extra == 'epoint'", editable = "packages/epoint" },
     { name = "integrify-kapitalbank", marker = "extra == 'all'", editable = "packages/kapitalbank" },
@@ -446,7 +453,7 @@ requires-dist = [
     { name = "integrify-postaguvercini", marker = "extra == 'all'", editable = "packages/postaguvercini" },
     { name = "integrify-postaguvercini", marker = "extra == 'postaguvercini'", editable = "packages/postaguvercini" },
 ]
-provides-extras = ["azericard", "clopos", "epoint", "kapitalbank", "lsim", "postaguvercini", "all"]
+provides-extras = ["azericard", "clopos", "ecustoms", "epoint", "kapitalbank", "lsim", "postaguvercini", "all"]
 
 [package.metadata.requires-dev]
 dev = [
@@ -501,7 +508,7 @@ requires-dist = [{ name = "integrify-core", editable = "packages/core" }]
 
 [[package]]
 name = "integrify-core"
-version = "1.2.0"
+version = "1.2.1"
 source = { editable = "packages/core" }
 dependencies = [
     { name = "httpx" },
@@ -513,6 +520,17 @@ requires-dist = [
     { name = "httpx", specifier = ">=0.27.2,<1" },
     { name = "pydantic", specifier = ">=2.11.10,<3" },
 ]
+
+[[package]]
+name = "integrify-ecustoms"
+version = "1.0.0"
+source = { editable = "packages/ecustoms" }
+dependencies = [
+    { name = "integrify-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "integrify-core", editable = "packages/core" }]
 
 [[package]]
 name = "integrify-epoint"
