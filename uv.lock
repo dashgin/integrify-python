@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 2
 requires-python = ">=3.10"
 resolution-markers = [
     "python_full_version >= '3.11'",
@@ -15,6 +15,7 @@ members = [
     "integrify-epoint",
     "integrify-kapitalbank",
     "integrify-lsim",
+    "integrify-payriff",
     "integrify-postaguvercini",
 ]
 
@@ -256,7 +257,7 @@ name = "exceptiongroup"
 version = "1.3.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "typing-extensions" },
+    { name = "typing-extensions", marker = "python_full_version < '3.11'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/50/79/66800aadf48771f6b62f7eb014e352e5d06856655206165d775e675a02c9/exceptiongroup-1.3.1.tar.gz", hash = "sha256:8b412432c6055b0b7d14c310000ae93352ed6754f70fa8f7c34141f91c4e3219", size = 30371, upload-time = "2025-11-21T23:01:54.787Z" }
 wheels = [
@@ -384,6 +385,7 @@ all = [
     { name = "integrify-epoint" },
     { name = "integrify-kapitalbank" },
     { name = "integrify-lsim" },
+    { name = "integrify-payriff" },
     { name = "integrify-postaguvercini" },
 ]
 azericard = [
@@ -400,6 +402,9 @@ kapitalbank = [
 ]
 lsim = [
     { name = "integrify-lsim" },
+]
+payriff = [
+    { name = "integrify-payriff" },
 ]
 postaguvercini = [
     { name = "integrify-postaguvercini" },
@@ -443,10 +448,12 @@ requires-dist = [
     { name = "integrify-kapitalbank", marker = "extra == 'kapitalbank'", editable = "packages/kapitalbank" },
     { name = "integrify-lsim", marker = "extra == 'all'", editable = "packages/lsim" },
     { name = "integrify-lsim", marker = "extra == 'lsim'", editable = "packages/lsim" },
+    { name = "integrify-payriff", marker = "extra == 'all'", editable = "packages/payriff" },
+    { name = "integrify-payriff", marker = "extra == 'payriff'", editable = "packages/payriff" },
     { name = "integrify-postaguvercini", marker = "extra == 'all'", editable = "packages/postaguvercini" },
     { name = "integrify-postaguvercini", marker = "extra == 'postaguvercini'", editable = "packages/postaguvercini" },
 ]
-provides-extras = ["azericard", "clopos", "epoint", "kapitalbank", "lsim", "postaguvercini", "all"]
+provides-extras = ["azericard", "clopos", "epoint", "kapitalbank", "lsim", "payriff", "postaguvercini", "all"]
 
 [package.metadata.requires-dev]
 dev = [
@@ -540,6 +547,17 @@ requires-dist = [{ name = "integrify-core", editable = "packages/core" }]
 name = "integrify-lsim"
 version = "1.1.0"
 source = { editable = "packages/lsim" }
+dependencies = [
+    { name = "integrify-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "integrify-core", editable = "packages/core" }]
+
+[[package]]
+name = "integrify-payriff"
+version = "0.1.0"
+source = { editable = "packages/payriff" }
 dependencies = [
     { name = "integrify-core" },
 ]

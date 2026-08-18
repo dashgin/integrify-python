@@ -1,0 +1,22 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: Integrify-Payriff
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Dashgin
+    family-names: Khudiyev
+    email: hasanfarajov.ml@gmail.com
+repository-code: 'https://github.com/integrify-sdk/integrify-python/tree/main/packages/payriff'
+url: 'https://integrify.mmzeynalli.dev/'
+abstract: >-
+  Integrify is a request library that eases the API integrations.
+  This library is for integrating the Payriff payment gateway.
+keywords:
+  - integrify
+  - payment-gateway
+license: MIT

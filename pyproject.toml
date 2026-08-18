@@ -46,6 +46,7 @@ clopos = ["integrify-clopos"]
 epoint = ["integrify-epoint"]
 kapitalbank = ["integrify-kapitalbank"]
 lsim = ["integrify-lsim"]
+payriff = ["integrify-payriff"]
 postaguvercini = ["integrify-postaguvercini"]
 # Convenience: pull in every integration at once.
 all = [
@@ -54,6 +55,7 @@ all = [
     "integrify-epoint",
     "integrify-kapitalbank",
     "integrify-lsim",
+    "integrify-payriff",
     "integrify-postaguvercini",
 ]
 
@@ -89,6 +91,7 @@ integrify-clopos = { workspace = true }
 integrify-epoint = { workspace = true }
 integrify-kapitalbank = { workspace = true }
 integrify-lsim = { workspace = true }
+integrify-payriff = { workspace = true }
 integrify-postaguvercini = { workspace = true }
 
 [dependency-groups]
